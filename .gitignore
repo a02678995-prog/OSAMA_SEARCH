@@ -1,4 +1,7 @@
-*.db
+osama.db
 backup/
 __pycache__/
+*.pyc
 .env
+.venv/
+venv/
